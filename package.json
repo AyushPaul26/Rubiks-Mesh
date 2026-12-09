@@ -6,7 +6,8 @@
     "scripts": {
         "tsc:watch": "tsc --watch",
         "start": "concurrently --kill-others --names tsc,web-dev-server \"npm run tsc:watch\" \"web-dev-server --config web-dev-server.config.js\"",
-        "build": "rimraf dist && tsc && rollup -c rollup.config.js"
+        "build": "rimraf dist && tsc && rollup -c rollup.config.js",
+        "test": "vitest run"
     },
     "keywords": ["rubik-cube", "rubik", "threejs", "webgl", "game"],
     "author": "Shubham Mohite",
@@ -19,7 +20,8 @@
         "deepmerge": "^4.2.2",
         "rimraf": "^3.0.2",
         "rollup": "^2.60.2",
-        "typescript": "^4.5.2"
+        "typescript": "^4.5.2",
+        "vitest": "^2.1.9"
     },
     "dependencies": {
         "three": "^0.135.0"
